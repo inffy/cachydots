@@ -1,0 +1,190 @@
+{
+  "globalShortcut": "Alt+Ctrl+Space",
+  "mcpServers": {
+    "linux-tools": {
+      "command": "/home/linuxbrew/.linuxbrew/bin/linux-mcp-server",
+      "args": [],
+      "env": {
+        "LINUX_MCP_USER": "juha",
+        "LINUX_MCP_LOG_LEVEL": "INFO"
+      }
+    }
+  },
+  "coworkUserFilesPath": "/home/juha/Claude",
+  "preferences": {
+    "coworkBrowserToolsEnabled": true,
+    "coworkPreferredBrowser": "built_in",
+    "launchPreviewPersistedWorkspaces": [
+      "cowork-shared"
+    ],
+    "launchPreviewSessionScopedSessions": [],
+    "launchChromeImportPrompt": "dismissed",
+    "localAgentModeTrustedFolders": [
+      "/var/home/juha/dev/cpgui",
+      "/var/home/juha/dev/common",
+      "/var/home/juha/dev/aurora",
+      "/var/home/juha/dev/main",
+      "/var/home/juha/dev/aurora-docs"
+    ],
+    "remoteFolderConsentMemory": [
+      "/var/home/juha/dev/aurora",
+      "/var/home/juha/dev/aurora-docs"
+    ],
+    "remoteChatFolderGrants": {
+      "1faa693b-4dbc-482b-881b-6dc744f4dc2e": {
+        "orgUuid": "80e70c9d-c835-469b-8b14-815747c62314",
+        "accountUuid": "a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae",
+        "folders": [
+          "/var/home/juha"
+        ]
+      },
+      "2ee2117b-b22e-4d88-8e4e-3e3aff709a76": {
+        "orgUuid": "80e70c9d-c835-469b-8b14-815747c62314",
+        "accountUuid": "a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae",
+        "folders": [
+          "/var/home/juha/dotfiles/zsh/.config/zshrc"
+        ]
+      },
+      "c8710e9e-6dcd-441b-9e18-9767e2862c38": {
+        "orgUuid": "80e70c9d-c835-469b-8b14-815747c62314",
+        "accountUuid": "a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae",
+        "folders": [
+          "/var/home/juha/dev/aurora-docs"
+        ]
+      }
+    },
+    "remoteChatFolderAccessReports": {
+      "c8710e9e-6dcd-441b-9e18-9767e2862c38": {
+        "orgUuid": "80e70c9d-c835-469b-8b14-815747c62314",
+        "accountUuid": "a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae",
+        "generation": 1795775740678,
+        "digest": "iHBKd9Y5DGicr7-ezP4yVF",
+        "settled": true
+      }
+    },
+    "coworkLegacyRootGrantsPruned": true,
+    "coworkScheduledTasksEnabled": true,
+    "coworkHipaaRestricted": false,
+    "orgWorkAcrossAppsDisabled": false,
+    "ccdScheduledTasksEnabled": true,
+    "keptLaunchDiskLatched": "first",
+    "keptLaunchLatchedOrganization": "80e70c9d-c835-469b-8b14-815747c62314",
+    "keptLaunchEdgeAnsweredAt": 1796648401000,
+    "launchWorkHoldDisabledLatched": true,
+    "launchChunkCacheLatched": true,
+    "customShortcutsLatched": true,
+    "crashpadUploadLatched": true,
+    "errorReportsToIntakeLatched": true,
+    "runRecordsToIntakeLatched": true,
+    "sidebarMode": "chat",
+    "bypassPermissionsGateByAccount": {
+      "a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae": false
+    },
+    "coworkWebSearchEnabled": true,
+    "coworkModelAutoFallbackByAccount": {
+      "a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae": true
+    },
+    "remoteToolsDeviceName": "echo",
+    "ccRemoteControlDefaultEnabled": true,
+    "remoteControlExcludedFolders": [],
+    "remoteControlPinnedFolders": [
+      "/var/home/juha/dev",
+      "/var/home/juha/dev/aurora"
+    ],
+    "epitaxyPrefs": {
+      "starred-local-code-sessions": [],
+      "starred-cowork-spaces": [],
+      "starred-session-groups": [],
+      "starred-local-routines": [],
+      "dframe-group-scopes": {},
+      "dframe-local-slice": {
+        "pinnedOrder": [],
+        "homeProjectsPinnedOrder": []
+      },
+      "dframe-code-sections": {
+        "a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae/80e70c9d-c835-469b-8b14-815747c62314": {
+          "sections": [
+            {
+              "id": "pinned",
+              "kind": "pinned",
+              "v": 2,
+              "name": "",
+              "order": 0,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            },
+            {
+              "id": "routines",
+              "kind": "routines",
+              "v": 2,
+              "name": "",
+              "order": 1,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": true,
+              "shown": false
+            },
+            {
+              "id": "sessions",
+              "kind": "sessions",
+              "v": 2,
+              "name": "",
+              "order": 2,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            }
+          ],
+          "migratedFrom": 1,
+          "prefsSeeded": true
+        }
+      },
+      "desktop-frame.paneStore.v1": {
+        "state": {
+          "extraPanesByMode": {},
+          "colWeightsByMode": {},
+          "rowSplit": 0.5,
+          "draftNonce": 0,
+          "lastPrimaryCodeSession": {
+            "id": "local_13372407-9116-4871-9c2a-edb930545b9f",
+            "type": "local"
+          }
+        },
+        "version": 4
+      },
+      "ultrathinkAvailable.claude-opus-5-5.a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae": true,
+      "epitaxy-auto-default-notice-seen.a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae": true,
+      "epitaxy-transcript-links-in-preview": false,
+      "epitaxy-transcript-links-chooser-seen": true,
+      "epitaxy-auto-mode-denial-count.a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae": 5,
+      "epitaxy.lateViewDefault": false,
+      "epitaxy-silken-mitten-showings.a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae": [
+        1796276850902
+      ],
+      "epitaxy-silken-mitten-seen.a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae": true,
+      "projects.harborSeen.a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae": {},
+      "epitaxy-auto-setup-band-seen.a5cd3f3f-f1d4-45f8-89f5-f6685ae4bcae": true
+    }
+  }
+}

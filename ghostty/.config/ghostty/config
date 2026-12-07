@@ -1,0 +1,8 @@
+theme = Catppuccin Mocha
+font-family = CaskaydiaMono Nerd Font
+background-opacity = 0.8
+term = xterm-256color
+clipboard-read = allow
+clipboard-write = allow
+copy-on-select = false
+gtk-titlebar = false
