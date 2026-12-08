@@ -4,6 +4,7 @@ BackgroundOpacity=0.92
 ColorScheme=user:499166a5-d4c2-4c8d-83dd-c49b7d2ea2bb.colorscheme
 FontFamily=CaskaydiaMono Nerd Font Mono
 FontPointSize=11
+ShowScrollBar=false
 UseSystemFont=false
 
 [Presets]
